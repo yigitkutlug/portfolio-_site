@@ -19,34 +19,29 @@ Projenin temel amacı; kişisel bilgileri, projeleri ve içerikleri dinamik bir 
 
 ## 📁 Proje Yapısı
 
-
-
+```text
+portfolio/
 ├── app.js
 ├── package.json
 ├── package-lock.json
 ├── views/
-├── public/
-
-
+└── public/
+```
 
 ---
 
 ## ⚙️ Kurulum ve Çalıştırma
 
-Projeyi yerel ortamda çalıştırmak için aşağıdaki adımları izleyin:
+Projeyi yerel ortamda çalıştırmak için aşağıdaki komutları kullanın.
 
-
+```bash
 git clone https://github.com/yigitkutlug/portfolio-_site.git
-cd portfolio-_site
-npm install
+cd portfolio-_site/portfolio
+npm ci
 npm start
+```
 
-
-Uygulama varsayılan olarak aşağıdaki adreste çalışır:
-
-
-http://localhost:3000
-
+Uygulama varsayılan olarak `http://localhost:3000` adresinde çalışır.
 
 ---
 
@@ -83,6 +78,3 @@ Aktif Kullanılan Domain Linki : yigitkutlug.info
 ## 📝 Lisans
 
 Bu proje kişisel ve eğitim amaçlı olarak geliştirilmiştir.
-
-```
-
